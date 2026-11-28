@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="th" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- แก้ไขเอง: เปลี่ยนชื่อหน้าเว็บที่จะแสดงบนแท็บเบราว์เซอร์ -->
+  <title>ปลื้ม อภิปรียา ✦ Portfolio</title>
+
+  <!-- ฟอนต์ภาษาไทยร่วมสมัย (Anuphan) และฟอนต์ดิสเพลย์สุดเท่ (Syne) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.8 CSS ผ่าน CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- ไฟล์ CSS ของโครงการ (ใช้ relative path) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- แถบนำทางทรงแคปซูลลอยตัว -->
+  <header class="sticky-top pt-3 px-2 px-sm-0">
+    <nav class="navbar navbar-expand-lg container navbar-capsule px-3 px-lg-4 py-2" aria-label="เมนูหลัก">
+      <!-- แก้ไขเอง: ชื่อและสัญลักษณ์บนแถบนำทาง -->
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2 m-0" href="#home">
+        <span class="sparkle-badge" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z"></path>
+          </svg>
+        </span>
+        <span class="brand-name">ปลื้ม อภิปรียา</span>
+      </a>
+
+      <div class="d-flex align-items-center gap-2 order-lg-3">
+        <button
+          id="theme-toggle"
+          type="button"
+          class="btn btn-sm theme-pill-btn rounded-pill d-inline-flex align-items-center gap-2 px-3 py-1"
+          aria-pressed="false"
+          aria-label="สลับโหมดสว่างและโหมดมืด"
+        >
+          <span id="theme-toggle-icon" class="d-inline-flex" aria-hidden="true"></span>
+          <span id="theme-toggle-text">โหมดมืด</span>
+        </button>
+
+        <button
+          class="navbar-toggler border-0 shadow-none p-1"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="เปิดหรือปิดเมนูนำทาง"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse order-lg-2" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1 mt-2 mt-lg-0">
+          <li class="nav-item">
+            <a class="nav-link px-3" href="#home">หน้าแรก</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link px-3" href="#about">ตัวตน &amp; กีฬา</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link px-3" href="#projects">ผลงาน</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link px-3" href="#contact">ติดต่อ</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ส่วนที่ 1: หน้าแรกสไตล์นิตยสาร / Zine Cover -->
+    <section id="home" class="hero-stage pt-4 pb-5">
+      <div class="container py-lg-4">
+        <!-- แถวสติกเกอร์ด้านบน -->
+        <div class="d-flex flex-wrap align-items-center gap-2 mb-4">
+          <!-- แก้ไขเอง: ข้อความสติกเกอร์ด้านบนหัวข้อ -->
+          <span class="sticker-tag sticker-pink">นักศึกษาแพทย์ ปี 2</span>
+          <span class="sticker-tag sticker-cream">โรงพยาบาลรามาธิบดี</span>
+          <span class="sticker-tag sticker-outline">สายกีฬา · ชวนเล่นได้ ♡</span>
+        </div>
+
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-7">
+            <div class="position-relative">
+              <!-- แก้ไขเอง: ชื่อและคำแนะนำตัว -->
+              <h1 class="zine-title fw-bold mb-3">
+                <span class="d-block small-greeting mb-1">สวัสดีค่ะ, นี่คือพื้นที่ของ</span>
+                <span class="name-pop">ปลื้ม อภิปรียา</span>
+              </h1>
+            </div>
+
+            <p class="hero-copy mb-4">
+              ปัจจุบันเป็นนักศึกษาแพทย์ชั้นปีที่ 2 โรงพยาบาลรามาธิบดี
+              หน้านี้รวมข้อมูลแนะนำตัวสำหรับอาจารย์ พร้อมตารางกีฬาที่เพื่อน ๆ
+              และผู้ร่วมกิจกรรมสามารถทักมาชวนเล่นด้วยกันได้ค่ะ
+            </p>
+
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#about" class="btn btn-pop rounded-pill px-4 py-2 fw-bold d-inline-flex align-items-center gap-2">
+                <span>ดูกีฬาที่ชวนเล่นได้</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+              <a href="#contact" class="btn btn-pop-ghost rounded-pill px-4 py-2 fw-bold">
+                ทักมาคุยกัน
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <!-- บัตรพาสกิจกรรมสไตล์ Y2K Chic (แทนรูปภาพในรอบแรก) -->
+            <aside class="pass-card" aria-label="บัตรข้อมูลโดยย่อ">
+              <div class="pass-top d-flex justify-content-between align-items-center px-4 py-3">
+                <span class="pass-code">RAMATHIBODI · Y2</span>
+                <span class="pass-heart" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path>
+                  </svg>
+                </span>
+              </div>
+
+              <div class="pass-body p-4">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <div class="avatar-monogram fw-bold" aria-hidden="true">ปลื้ม</div>
+                  <div>
+                    <h2 class="h5 fw-bold mb-0">ปลื้ม อภิปรียา</h2>
+                    <p class="small text-muted-pink mb-0">นักศึกษาแพทย์ชั้นปีที่ 2</p>
+                  </div>
+                </div>
+
+                <div class="pass-meta-box p-3 mb-3">
+                  <div class="d-flex justify-content-between small mb-1">
+                    <span class="text-muted-pink">โรงพยาบาล</span>
+                    <span class="fw-semibold">รามาธิบดี</span>
+                  </div>
+                  <div class="d-flex justify-content-between small mb-1">
+                    <span class="text-muted-pink">กิจกรรมกีฬา</span>
+                    <span class="fw-semibold">6 ชนิด (ชวนได้)</span>
+                  </div>
+                  <div class="d-flex justify-content-between small">
+                    <span class="text-muted-pink">คติประจำใจ</span>
+                    <span class="text-muted-pink">[Placeholder]</span>
+                  </div>
+                </div>
+
+                <!-- แถบตกแต่งสไตล์ตั๋วกิจกรรม -->
+                <div class="barcode-strip" aria-hidden="true"></div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- แถบข้อความวิ่งสไตล์ Pop-Editorial -->
+    <div class="pink-ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>✦ ตีแบต</span>
+        <span>✦ เปตอง</span>
+        <span>✦ ปิงปอง</span>
+        <span>✦ เทนนิส</span>
+        <span>✦ ว่ายน้ำ</span>
+        <span>✦ วิ่ง</span>
+        <span>✦ ชวนเล่นได้เลยค่ะ</span>
+        <span>✦ ตีแบต</span>
+        <span>✦ เปตอง</span>
+        <span>✦ ปิงปอง</span>
+        <span>✦ เทนนิส</span>
+        <span>✦ ว่ายน้ำ</span>
+        <span>✦ วิ่ง</span>
+        <span>✦ ชวนเล่นได้เลยค่ะ</span>
+      </div>
+    </div>
+
+    <!-- ส่วนที่ 2: แนะนำตัวและกีฬาที่สนใจ -->
+    <section id="about" class="py-5">
+      <div class="container py-lg-3">
+        <!-- กล่องหน้าต่างแนะนำตัว -->
+        <div class="cute-window mb-5">
+          <div class="window-bar d-flex justify-content-between align-items-center px-3 px-md-4 py-2">
+            <div class="d-flex align-items-center gap-2" aria-hidden="true">
+              <span class="win-dot dot-1"></span>
+              <span class="win-dot dot-2"></span>
+              <span class="win-dot dot-3"></span>
+            </div>
+            <span class="window-label">ABOUT.NOTE</span>
+          </div>
+
+          <div class="p-4 p-md-5">
+            <div class="row g-4 align-items-center">
+              <div class="col-lg-4">
+                <h2 class="display-6 fw-bold mb-2">เกี่ยวกับปลื้ม</h2>
+                <p class="small text-muted-pink mb-0">ข้อมูลแนะนำตัวสำหรับอาจารย์และผู้ร่วมกิจกรรม</p>
+              </div>
+              <div class="col-lg-8">
+                <!-- แก้ไขเอง: ปรับปรุงหรือเพิ่มข้อความแนะนำตัว -->
+                <p class="fs-5 fw-semibold mb-3">
+                  ปลื้ม อภิปรียา ปัจจุบันเป็นนักศึกษาแพทย์ชั้นปีที่ 2 โรงพยาบาลรามาธิบดี
+                </p>
+                <div class="memo-placeholder p-3">
+                  [Placeholder: เขียนแนะนำตัวเพิ่มเติม เช่น ความสนใจด้านการเรียนแพทย์ บุคลิกการทำงานร่วมกับเพื่อน หรือสิ่งที่อยากลองทำในปีนี้]
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ส่วนย่อย: กีฬาทั้ง 6 ชนิด แยกเป็นแต่ละกิจกรรม -->
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+          <div>
+            <span class="pop-kicker">PLAYLIST OF SPORTS</span>
+            <h3 class="h2 fw-bold mt-1 mb-1">กีฬาและกิจกรรมที่สนใจ</h3>
+            <p class="text-muted-pink mb-0">
+              แยกเป็นรายกิจกรรมไว้ตรงนี้เลย ใครอยากหาเพื่อนเล่นทักมาชวนได้ตลอดค่ะ
+            </p>
+          </div>
+          <span class="sticker-tag sticker-pink">ชวนเล่นได้ทุกอย่าง!</span>
+        </div>
+
+        <!-- แก้ไขเอง: เพิ่มเวลาว่างหรือสถานที่ที่สะดวกในแต่ละกิจกรรม -->
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+          <div class="col">
+            <article class="sport-sticker h-100 p-4">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <span class="sport-pill-num">01</span>
+                <span class="sport-svg-box" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="15" cy="9" r="5"></circle>
+                    <path d="m11.5 12.5-7 7"></path>
+                    <path d="M7 17l-2 2"></path>
+                  </svg>
+                </span>
+              </div>
+              <h4 class="h4 fw-bold mb-2">ตีแบต</h4>
+              <p class="small text-muted-pink mb-4">
+                [Placeholder: ระบุเวลาที่สะดวกหรือคอร์ตประจำ]
+              </p>
+              <span class="invite-stamp">ชวนเล่นได้ ♡</span>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="sport-sticker h-100 p-4">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <span class="sport-pill-num">02</span>
+                <span class="sport-svg-box" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="7"></circle>
+                    <circle cx="12" cy="12" r="2"></circle>
+                  </svg>
+                </span>
+              </div>
+              <h4 class="h4 fw-bold mb-2">เปตอง</h4>
+              <p class="small text-muted-pink mb-4">
+                [Placeholder: ระบุสถานที่หรือช่วงเวลาที่สะดวก]
+              </p>
+              <span class="invite-stamp">ชวนเล่นได้ ♡</span>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="sport-sticker h-100 p-4">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <span class="sport-pill-num">03</span>
+                <span class="sport-svg-box" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="13" cy="10" r="6"></circle>
+                    <path d="M9 14l-5 5"></path>
+                    <circle cx="19" cy="18" r="2"></circle>
+                  </svg>
+                </span>
+              </div>
+              <h4 class="h4 fw-bold mb-2">ปิงปอง</h4>
+              <p class="small text-muted-pink mb-4">
+                [Placeholder: ระบุเวลาว่างหรือหมายเหตุเพิ่มเติม]
+              </p>
+              <span class="invite-stamp">ชวนเล่นได้ ♡</span>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="sport-sticker h-100 p-4">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <span class="sport-pill-num">04</span>
+                <span class="sport-svg-box" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="8"></circle>
+                    <path d="M6.5 6.5a7.5 7.5 0 0 0 11 11"></path>
+                    <path d="M17.5 6.5a7.5 7.5 0 0 1-11 11"></path>
+                  </svg>
+                </span>
+              </div>
+              <h4 class="h4 fw-bold mb-2">เทนนิส</h4>
+              <p class="small text-muted-pink mb-4">
+                [Placeholder: ระบุสนามหรือเวลาที่นัดตีด้วยกันได้]
+              </p>
+              <span class="invite-stamp">ชวนเล่นได้ ♡</span>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="sport-sticker h-100 p-4">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <span class="sport-pill-num">05</span>
+                <span class="sport-svg-box" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0"></path>
+                    <path d="M2 17c2-2 4-2 6 0s4 2 6 0 4-2 6 0"></path>
+                  </svg>
+                </span>
+              </div>
+              <h4 class="h4 fw-bold mb-2">ว่ายน้ำ</h4>
+              <p class="small text-muted-pink mb-4">
+                [Placeholder: ระบุสระว่ายน้ำหรือเวลาที่ไปประจำ]
+              </p>
+              <span class="invite-stamp">ชวนเล่นได้ ♡</span>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="sport-sticker h-100 p-4">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <span class="sport-pill-num">06</span>
+                <span class="sport-svg-box" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M13 4v6l5 3"></path>
+                    <circle cx="12" cy="12" r="9"></circle>
+                  </svg>
+                </span>
+              </div>
+              <h4 class="h4 fw-bold mb-2">วิ่ง</h4>
+              <p class="small text-muted-pink mb-4">
+                [Placeholder: ระบุระยะทางหรือเวลาวิ่งที่สะดวก]
+              </p>
+              <span class="invite-stamp">ชวนเล่นได้ ♡</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ส่วนที่ 3: ผลงาน โครงงาน และกิจกรรม (Placeholder สำหรับข้อมูลจริงในอนาคต) -->
+    <section id="projects" class="py-5">
+      <div class="container py-lg-2">
+        <div class="mb-4">
+          <span class="pop-kicker">ARCHIVE SLOTS</span>
+          <h2 class="h2 fw-bold mt-1 mb-2">ผลงานและกิจกรรมเพิ่มเติม</h2>
+          <p class="text-muted-pink mb-0">
+            บอร์ดเก็บโครงงานวิชาการ กิจกรรมนักศึกษา หรือประสบการณ์จริงที่จะมาเติมเพิ่มในอนาคต
+          </p>
+        </div>
+
+        <!-- แก้ไขเอง: แทนที่ Placeholder ด้านล่างด้วยโครงงานหรือกิจกรรมจริงเมื่อมีข้อมูล -->
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col">
+            <article class="memo-card h-100 p-4">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="memo-pin">PIN 01</span>
+                <span class="memo-badge">Placeholder</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">[Placeholder: โครงงานวิชาการ]</h3>
+              <p class="small text-muted-pink mb-0">
+                [Placeholder: สรุปบทบาท รายละเอียด และสิ่งที่ได้เรียนรู้จากโครงงาน]
+              </p>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="memo-card h-100 p-4">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="memo-pin">PIN 02</span>
+                <span class="memo-badge">Placeholder</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">[Placeholder: กิจกรรมนักศึกษา]</h3>
+              <p class="small text-muted-pink mb-0">
+                [Placeholder: อธิบายกิจกรรม ชมรม หรือบทบาทที่เข้าร่วมจริง]
+              </p>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="memo-card h-100 p-4">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="memo-pin">PIN 03</span>
+                <span class="memo-badge">Placeholder</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">[Placeholder: ประสบการณ์อื่น ๆ]</h3>
+              <p class="small text-muted-pink mb-0">
+                [Placeholder: เพิ่มข้อมูลหรืออ้างอิงที่ต้องการนำเสนอต่ออาจารย์]
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ส่วนที่ 4: ติดต่อ -->
+    <section id="contact" class="py-5">
+      <div class="container py-lg-2">
+        <div class="contact-poster p-4 p-md-5">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-7">
+              <span class="poster-tag d-inline-block mb-3">SAY HELLO ✦</span>
+              <h2 class="display-6 fw-bold mb-2">ติดต่อและชวนเล่นกีฬา</h2>
+              <p class="mb-0 poster-sub">
+                อาจารย์สามารถติดต่อเรื่องการเรียนหรือกิจกรรมทางวิชาการ
+                และเพื่อน ๆ สามารถทักมาชวนเล่นกีฬาได้ผ่านอีเมลนี้เลยค่ะ
+              </p>
+            </div>
+
+            <div class="col-lg-5">
+              <!-- แก้ไขเอง: ตรวจสอบอีเมลและเติมส่วนท้ายโดเมนให้ครบหากจำเป็น (เช่น .ac.th หรือ .edu) -->
+              <div class="contact-ticket p-4">
+                <div class="small text-muted-pink mb-1">อีเมลที่ยินดีเผยแพร่</div>
+                <a
+                  id="contact-email"
+                  href="mailto:abhipiya.paw@student.mahidol"
+                  class="ticket-email d-inline-block fw-bold text-decoration-none mb-3"
+                >
+                  abhipiya.paw@student.mahidol
+                </a>
+
+                <div class="d-flex flex-wrap gap-2 mb-3">
+                  <button
+                    id="copy-email-btn"
+                    type="button"
+                    class="btn btn-sm btn-pop rounded-pill px-3 py-2 d-inline-flex align-items-center gap-2"
+                  >
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                    <span id="copy-email-text">คัดลอกอีเมล</span>
+                  </button>
+                </div>
+
+                <!-- แก้ไขเอง: เพิ่มช่องทางติดต่ออื่น เช่น LINE หรือ Instagram หากต้องการเผยแพร่ -->
+                <p class="small text-muted-pink mb-0">
+                  ช่องทางเพิ่มเติม: [Placeholder: เพิ่มลิงก์หรือไอดีติดต่ออื่น]
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2 small">
+      <!-- แก้ไขเอง: ข้อความท้ายหน้าเว็บ -->
+      <span class="fw-medium">ปลื้ม อภิปรียา · นักศึกษาแพทย์ชั้นปีที่ 2 โรงพยาบาลรามาธิบดี</span>
+      <a href="#home" class="footer-back text-decoration-none fw-bold">ขึ้นด้านบน ↑</a>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3.8 JS Bundle ผ่าน CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- ไฟล์ JavaScript ของโครงการ (ใช้ relative path) -->
+  <script src="script.js"></script>
+</body>
+</html>
